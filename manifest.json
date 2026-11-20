@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "ApplyTrack",
+  "version": "1.0.0",
+  "description": "Track internships and job applications in one place.",
+  "permissions": ["storage", "activeTab"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "ApplyTrack"
+  }
+}

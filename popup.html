@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ApplyTrack</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <div class="logo">A</div>
+            <div>
+                <h1>ApplyTrack</h1>
+                <p>Career application tracker</p>
+            </div>
+        </header>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h2 id="totalCount">0</h2>
+                <p>Total</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="appliedCount">0</h2>
+                <p>Applied</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="interviewCount">0</h2>
+                <p>Interview</p>
+            </div>
+        </section>
+
+        <button id="showFormBtn" class="add-btn">
+            + Add Application
+        </button>
+
+        <section id="applicationForm" class="form-section hidden">
+
+            <h2>New Application</h2>
+
+            <input type="text" id="company" placeholder="Company name">
+
+            <input type="text" id="role" placeholder="Job role">
+
+            <input type="url" id="jobLink" placeholder="Job link">
+
+            <input type="date" id="deadline">
+
+            <select id="status">
+                <option value="Saved">Saved</option>
+                <option value="Applied">Applied</option>
+                <option value="Assessment">Assessment</option>
+                <option value="Interview">Interview</option>
+                <option value="Offer">Offer</option>
+                <option value="Rejected">Rejected</option>
+            </select>
+
+            <button id="saveBtn" class="save-btn">
+                Save Application
+            </button>
+
+            <button id="cancelBtn" class="cancel-btn">
+                Cancel
+            </button>
+
+        </section>
+
+        <section class="applications-section">
+
+            <h2>Recent Applications</h2>
+
+            <div id="applicationsList">
+                <p class="empty-state">No applications yet.</p>
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="popup.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 380px;
+    min-height: 500px;
+    background: #0f172a;
+    color: #f1f5f9;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.logo {
+    width: 42px;
+    height: 42px;
+    background: #3b82f6;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+header h1 {
+    font-size: 21px;
+}
+
+header p {
+    color: #94a3b8;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+.stats {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.stat-card {
+    flex: 1;
+    background: #1e293b;
+    border: 1px solid #334155;
+    padding: 15px 10px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.stat-card h2 {
+    font-size: 23px;
+    color: #60a5fa;
+}
+
+.stat-card p {
+    color: #94a3b8;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 9px;
+    padding: 11px;
+    font-size: 14px;
+    font-weight: bold;
+    width: 100%;
+}
+
+.add-btn {
+    background: #2563eb;
+    color: white;
+    margin-bottom: 18px;
+}
+
+.add-btn:hover {
+    background: #1d4ed8;
+}
+
+.form-section {
+    background: #1e293b;
+    border: 1px solid #334155;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.form-section h2,
+.applications-section h2 {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 11px;
+    margin-bottom: 10px;
+    background: #0f172a;
+    color: white;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #3b82f6;
+}
+
+.save-btn {
+    background: #16a34a;
+    color: white;
+    margin-top: 4px;
+}
+
+.cancel-btn {
+    background: #334155;
+    color: #cbd5e1;
+    margin-top: 8px;
+}
+
+.hidden {
+    display: none;
+}
+
+.applications-section {
+    margin-top: 8px;
+}
+
+.empty-state {
+    color: #64748b;
+    text-align: center;
+    padding: 25px 10px;
+    background: #1e293b;
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+.application-card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    padding: 12px;
+    margin-bottom: 10px;
+}
+
+.application-card h3 {
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.application-card p {
+    font-size: 12px;
+    color: #94a3b8;
+    margin-bottom: 8px;
+}
+
+.status {
+    display: inline-block;
+    font-size: 11px;
+    padding: 5px 8px;
+    border-radius: 20px;
+    background: #334155;
+    color: #bfdbfe;
+}
+
+.delete-btn {
+    background: #7f1d1d;
+    color: #fecaca;
+    margin-top: 9px;
+    font-size: 12px;
+    padding: 8px;
+}

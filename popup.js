@@ -170,6 +170,20 @@ async function renderApplications() {
         });
 
     });
+     document.querySelectorAll(".edit-btn").forEach(button => {
+
+        button.addEventListener("click", async () => {
+
+            const id = Number(button.dataset.id);
+
+            const result = await chrome.storage.local.get("applications");
+
+            const application = (result.applications || []).find(app => app.id === id);
+                            console.log(application);
+
+        });
+
+    });
 
 
     updateStats(applications);

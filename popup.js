@@ -139,6 +139,10 @@ async function renderApplications() {
                 : ""
             }
 
+            <button class="edit-btn" data-id="${application.id}">
+                Edit
+            </button>
+
             <button class="delete-btn" data-id="${application.id}">
                 Delete
             </button>
@@ -170,7 +174,10 @@ async function renderApplications() {
         });
 
     });
-     document.querySelectorAll(".edit-btn").forEach(button => {
+
+
+    // Edit application - currently retrieves application details
+    document.querySelectorAll(".edit-btn").forEach(button => {
 
         button.addEventListener("click", async () => {
 
@@ -178,8 +185,10 @@ async function renderApplications() {
 
             const result = await chrome.storage.local.get("applications");
 
-            const application = (result.applications || []).find(app => app.id === id);
-                            console.log(application);
+            const application = (result.applications || [])
+                .find(app => app.id === id);
+
+            console.log("Application selected for editing:", application);
 
         });
 

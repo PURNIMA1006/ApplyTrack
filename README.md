@@ -59,7 +59,7 @@ Instead of losing track of application deadlines, companies, or application stat
 
 ## 👩‍💻 Author
 
-**Purnima Agrawal**
+### Purnima Agrawal
 
 B.Tech CSIT Student | Aspiring Software Engineer
 
